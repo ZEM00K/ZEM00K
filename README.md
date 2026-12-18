@@ -1,10 +1,5 @@
 
 
-</a>
-</p>
-   
- ![](https://files.catbox.moe/qs2kp5.png)
-<div align="center">
 
 
 
